@@ -1,334 +1,308 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- SEO -->
-  <title>Giant Peacock Bass Trip</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trophy Peacock Bass Luxury Jet Trip | Amazon Fishing Wild</title>
   <meta name="description" content="27 Years of Fishing Expertise: Experience the Difference">
-  <meta name="keywords"
-    content="Amazon Fishing Wild, fishing wild, peacock, peacock bass trip, multi species trip, multi species, fishing, amazon trips, exploratory trip, giant peacock bass">
-
-  <!-- Fonts & Icons -->
-  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
-
-  <!-- CSS (cache busting) -->
-  <link rel="stylesheet" href="/css/sportFishing.css?v=1.0.4" />
+  <meta name="keywords" content="Amazon Fishing Wild, peacock bass, giant peacock bass, peacock bass trip, Rio Negro, amazon trips">
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/sportFishingNew.css">
+  <style>
+    /* rodapé igual ao padrão da página exploratória */
+    .footer .footer-col p, .footer .footer-col li { margin: 4px 0; }
+    .footer .footer-col.right { text-align: right; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+  </style>
 </head>
-
-
-
 <body>
 
-  <!-- VIDEO MODAL -->
-  <div class="video-modal" id="videoModal">
-    <div class="video-modal-content">
-      <span class="video-close" onclick="closeVideoModal()">&times;</span>
-
-      <div class="video-wrapper">
-        <iframe id="youtubeFrame" src="" title="Amazon Multi Species Trip" frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen>
-        </iframe>
-      </div>
-    </div>
-  </div>
-  <header class="header" id="home">
-    <nav>
-      <div class="nav container">
-        <a href="index.html" class="nav__logo">
-          <img src="/assets/bannerAtt.png" class="imgLogo" alt="Logo">
-        </a>
-
-        <!-- Botão de abrir menu (mobile) -->
-        <div class="nav__toggle" id="nav-toggle">
-          ☰
-        </div>
-
-        <div class="nav__menu" id="nav-menu">
-          <ul class="nav__list">
-            <li><a href="index.html" class="nav__link">Home</a></li>
-
-            <li class="dropdown__item">
-              <a href="#" class="nav__link">
-                Our Trips <i class="ri-arrow-down-s-line dropdown__arrow"></i>
-              </a>
-              <ul class="dropdown__menu">
-                <li><a href="multiSpecies.html" class="dropdown__link">Multi-Species</a></li>
-                <li><a href="sportFishingPeacock.html" class="dropdown__link">Peacock Bass</a></li>
-                <li><a href="exploratoryTrip.html" class="dropdown__link">Exploratory</a></li>
-              </ul>
-            </li>
-            <li class="dropdown__item">
-              <a href="#" class="nav__link">
-                About <i class="ri-arrow-down-s-line dropdown__arrow"></i>
-              </a>
-              <ul class="dropdown__menu">
-                <li><a href="sobre.html" class="dropdown__link"> Meet Wellington Melo</a></li>
-              </ul>
-            </li>
-            <li><a href="index.html" class="nav__link">Contact</a></li>
-          </ul>
-        </div>
+  <header class="site-header" id="home">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo"><img src="/assets/bannerAtt.png" alt="Amazon Fishing Wild Logo"></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu"><i class="ri-menu-3-line"></i></button>
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="#concept">Concept</a>
+        <a href="#fishing">Fishing</a>
+        <a href="#vessel">Vessel</a>
+        <a href="#journey">Journey</a>
+        <a href="#dates">Dates</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="nav-cta">Contact</a>
       </div>
     </nav>
   </header>
 
-  <div class="video-background">
-    <video autoplay muted loop>
-      <source src="/videos/videoGuariba.mp4" type="video/mp4">
-    </video>
-  </div>
-
-  <div class="section__container header__container">
-    <div class="header__content">
-      <h3 class="section__subheader">TRIP HOSTED BY WELLINGTON MELO OR HERALDO REGIS</h3>
-      <h1 class="section__header">
-        Welcome to the Amazon Rainforest
-      </h1>
-      <div class="scroll__btn">
-        <a href="#about">
-          Scroll down
-          <span><i class="ri-arrow-down-line"></i></span>
-        </a>
-      </div>
-
-      <!-- WATCH EXPERIENCE -->
-      <div class="watch-experience">
-        <button class="watch-btn" onclick="openVideoModal()">
-          <i class="ri-play-circle-fill"></i>
-          Watch the video
-        </button>
-      </div>
-      <div class="header__socials">
-        <span>Follow us</span>
-        <a href="https://www.instagram.com/amazonfishingw?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i
-            class="ri-instagram-line"></i></a>
-        <a href="https://wa.me/+559294946453" target="_blank" class="icon"><i class="fab fa-whatsapp"></i></a>
-      </div>
-    </div>
-  </div>
-
-  <section class="about">
-    <div class="section__container about__container" id="about">
-      <div class="about__content about__content-1">
-        <h3 class="section__subheader">GET STARTED</h3>
-        <h2 class="section__header">Amazon Sportfishing</h2>
-        <p class="textAboutExploratory">1. Season - August through March - 7 days in the spectacular Rio Negro basin</p>
-        <label for="modal-toggle-1" class="button_slide slide_right" onclick="openModal('modal-1')">Read more
-          <span><i class="ri-arrow-right-line"></i></span>
-        </label>
-        <div class="modal" id="modal-1">
-          <div class="modal-content">
-            <h2 class="section__header">More than just a fishing trip, A wholly immersive Amazon experience.</h2>
-            <p>
-              More than just a fishing trip, A wholly immersive Amazon experience
-              We will take care of all the logistical aspects of your trip, ensuring a smooth and safe journey from your
-              home to the city of Manaus and then to your specific fishing destination. Using Cessna Grand Caravan or
-              Caravan float planes, we ensure that our anglers reach their destination comfortably, allowing you to make
-              the most of your adventure.
-              The Giant Peacock Bass (or Tucunaré) is the most desired sport fish in the world. The pinnacle of peacock
-              bass fishing is the dreamed-of Amazonian Açú (Cichla temensis), the largest and most powerful peacock bass
-              in the world is found only in the vast Rio Negro basin, the home of the giant peacock bass.
-              The Negro and its tributaries offer hundreds of miles of untrammeled fishing waters. Some cities in the
-              basin have become famous for sport fishing, such as Barcelos and Santa Isabel do Rio Negro, in the state
-              of Amazonas. Undoubtedly, the Rio Negro basin is the dream of all those seeking Tucunaré.
-            </p>
-            <div class="imgContainerModal gallery">
-              <!-- <img src="/assets/peixeGaleria1.jpeg" class="imgModal" alt="">
-              <img src="/assets/peixeGaleria3.JPG" class="imgModal" alt=""> -->
-              <!-- <img src="/assets/peixeGaleria6.JPG" class="imgModal" alt=""> -->
-              <!-- <img src="/assets/peacockbassPeixe1.jpeg" class="imgModal" alt=""> -->
-              <img src="/assets/peacockbassPeixe2.jpeg" class="imgModal" alt="">
-              <!-- <img src="/assets/peacockbassPeixe3.jpeg" class="imgModal" alt=""> -->
-              <!-- <img src="/assets/peacockbassPeixe4.jpeg" class="imgModal" alt=""> -->
-              <img src="/assets/peacockbassPeixe5.jpeg" class="imgModal" alt="">
-
-              <!-- <video autoplay loop muted class="imgModal" controls>
-                <source src="videos/peacockBass.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-              </video> -->
-              <img src="/assets/bannerCardPeacockTeste - Copia.jpg" class="imgModal" alt="">
-
-
-            </div>
-            <span class="close-button" onclick="closeModal('modal-1')">Close</span>
-          </div>
+  <main>
+    <section class="hero">
+      <video autoplay muted loop playsinline class="hero-video">
+        <source src="/videos/videoGuariba.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <span class="eyebrow">Trophy Peacock Bass Luxury Jet Trip · Rio Negro</span>
+        <h1>More than fishing: the true pursuit of giant Peacock Bass</h1>
+        <p>Explosive topwater strikes, strategic mobility, and the opportunity to pursue the largest and most powerful Peacock Bass in the Amazon, in some of the Rio Negro’s most recognized fishing regions.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-gold">Request Availability</a>
+          <a href="#concept" class="btn btn-ghost">Explore the Experience</a>
+          <a href="https://www.youtube.com/watch?v=AHZfecemQhM" target="_blank" class="btn btn-ghost">Watch the Expedition Video</a>
         </div>
       </div>
-
-      <div class="about__content about__content-2">
-        <h3 class="section__subheader">Accommodations</h3>
-        <h2 class="section__header">Yacht Accommodations</h2>
-        <p class="textAboutExploratory">Our guests stay aboard the TUPANA-X yacht, a classic-style vessel in the heart
-          of the Amazon rainforest.</p>
-        <label for="modal-toggle-2" class="button_slide slide_right" onclick="openModal('modal-2')">Read more
-          <span><i class="ri-arrow-right-line"></i></span>
-        </label>
-        <div class="modal" id="modal-2">
-          <div class="modal-content">
-            <h2 class="tituloModal">Ready for adventure?</h2>
-            <p>Equipped with comfortable cabins, welcoming common areas and modern facilities, the yacht provides a
-              pleasant home base, allowing fishermen to relax and enjoy the region's unique natural landscape, all while
-              remaining embedded in the best peacock bass fishing spots in the world.</p>
-            <div class="imgContainerModal gallery">
-              <img src="/assets/peacockbassTrip (1).jpeg" class="imgModal" alt="">
-              <img src="/assets/peacockbassTrip (2).jpeg" class="imgModal" alt="">
-              <img src="/assets/peacockbassTrip (3).jpeg" class="imgModal" alt="">
-              <img src="/assets/peacockbassTrip (4).jpeg" class="imgModal" alt="">
-              <img src="/assets/peacockbassTrip (6).jpeg" class="imgModal" alt="">
-              <img src="/assets/peacockbassTrip (8).jpeg" class="imgModal" alt="">
-              <img src="/assets/banheiroViagem.jpg" class="imgModal" alt="">
-
-            </div>
-          </div>
-          <span class="close-button" onclick="closeModal('modal-2')">Close</span>
-        </div>
+      <div class="hero-stats reveal">
+        <div><strong>10</strong><span>Anglers per week</span></div>
+        <div><strong>6</strong><span>Full fishing days</span></div>
+        <div><strong>2</strong><span>Anglers per boat</span></div>
       </div>
-
-      <div class="about__content about__content-4">
-        <h3 class="section__subheader">Folder</h3>
-        <h2 class="section__header">Download Digital Brochure</h2>
-        <p>Our team specializes in peacock bass fishing, known for our expertise and consistent success in targeting
-          these prized fish.</p>
-        <label for="modal-toggle-4" class="button_slide slide_right" onclick="openModal('modal-4')">Read more
-          <span><i class="ri-arrow-right-line"></i></span>
-        </label>
-        <div id="modal-4" class="modal">
-          <div class="modal-content">
-            <div class="textDownload">
-              <a href="https://drive.google.com/file/d/11XN3feWeLrvT4d23WRExEpEnpHEW2Xai/view"> Download Brochure Here
-              </a>
-            </div>
-            <iframe class="pdfModal"
-              src="https://drive.google.com/file/d/11XN3feWeLrvT4d23WRExEpEnpHEW2Xai/preview"></iframe>
-          </div>
-          <span class="close-button" onclick="closeModal('modal-4')">Close</span>
-        </div>
-      </div>
-
-      <div class="about__content about__content-5">
-        <h3 class="section__subheader">Trip Itinerary</h3>
-        <h2 class="section__header">Calendar | Itinerary</h2>
-        <a href="calendarioSport.html" class="button-slide slide_right">Read more<span><i
-              class="ri-arrow-right-line"></i></span></a>
-        <div class="modal" id="modal-3">
-          <div class="modal-content">
-            <h2 class="tituloModal">ITINERARY MULTI-SPECIES VARIETY TRIP</h2>
-            <!-- <p></p> -->
-            <!-- <p class="textAboutExploratory">
-            </p> -->
-            <div class="imgContainerModal">
-            </div>
-            <span class="close-button" onclick="closeModal('modal-3')">Close</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <section class="galleryV2-section">
-      <div class="trip-price">
-        <span class="label">Giant Peacock Bass Trip Price:</span>
-        <span class="value">US$ 6,499.00</span>
-      </div>
-      </div>
-
-      <h2 class="galleryV2-title">Unforgettable Amazon Adventures</h2>
-      <p class="galleryV2-subtitle">
-        Stunning moments captured during our exclusive sport fishing expeditions.
-      </p>
-
-      <div class="galleryV2-wrapper gallery">
-        <button class="galleryV2-btn left" aria-label="Previous">&#10094;</button>
-
-        <div class="galleryV2-carousel" id="galleryV2Carousel">
-          <div class="galleryV2-item">
-            <img src="assets/peacockbassPeixe2.jpeg" alt="Fishing Image 2">
-          </div>
-          <div class="galleryV2-item">
-            <img src="assets/peacock5.jpeg" alt="Fishing Image 5">
-          </div>
-          <div class="galleryV2-item">
-            <img src="assets/peacock6.jpeg" alt="Fishing Image 5">
-          </div>
-          <div class="galleryV2-item">
-            <img src="assets/peacock7.jpeg" alt="Fishing Image 5">
-          </div>
-          <div class="galleryV2-item">
-            <img src="assets/peacock1.jpeg" alt="Fishing Image 5">
-          </div>
-          <div class="galleryV2-item">
-            <img src="assets/peacock3.jpeg" alt="Fishing Image 5">
-          </div>
-          <div class="galleryV2-item">
-            <img src="assets/peacock4.jpeg" alt="Fishing Image 5">
-          </div>
-        </div>
-        <button class="galleryV2-btn right" aria-label="Next">&#10095;</button>
-      </div>
-      <div class="galleryV2-dots" id="galleryV2Dots"></div>
     </section>
-  </section>
+
+    <section class="split-luxury section" id="concept">
+      <div class="split-photo reveal-left"><img src="/assets/peacockbassPeixe2.jpeg" alt="Giant Peacock Bass"></div>
+      <div class="split-copy reveal-right">
+        <span class="eyebrow dark">What is the Trophy Peacock Bass?</span>
+        <h2>Built around the giant.</h2>
+        <p>Trophy Peacock Bass is an operation dedicated to fishing for giant Peacock Bass, also known as Peacock Bass Temensis.</p>
+        <p>More than a general Amazon fishing experience, this operation was created for anglers seeking action, strategy, and the opportunity to pursue some of the largest Peacock Bass found in the Rio Negro basin.</p>
+        <p>Every part of the operation is designed around the fishing experience: the mobility of the vessel, the knowledge of the guides, the selection of fishing areas, and the ability to adapt strategies to fish behavior.</p>
+        <p>The result is a dynamic and intense experience for anglers who want to fully experience the power of Peacock Bass fishing in the Amazon.</p>
+      </div>
+      <div class="split-copy reveal-left">
+        <span class="eyebrow dark">What makes this operation different?</span>
+        <h2>Mobility and strategy.</h2>
+        <p>Trophy Peacock Bass combines mobility, technical knowledge, and strategy.</p>
+        <p>Throughout the week, the operation can explore different regions, lakes, beaches, creek entrances, riverbanks, and submerged structures, always according to water levels and fish behavior.</p>
+        <p>The experience does not depend on a single fishing area. The vessel allows the team to move in search of the best fishing conditions throughout the expedition.</p>
+        <p>Each day is planned to increase the chances of finding large fish and provoking more aggressive strikes.</p>
+      </div>
+      <div class="split-photo reveal-right"><img src="/assets/peacock5.jpeg" alt="Peacock Bass fishing"></div>
+    </section>
+
+    <section class="immersive-grid section">
+      <article class="feature-card tall reveal-left">
+        <img src="/assets/peacock6.jpeg" alt="Rio Negro">
+        <div>
+          <span>Where does the operation take place?</span>
+          <h3>Rio Negro</h3>
+          <p>The operation takes place in the Rio Negro region and its tributaries, one of the world’s most recognized areas for giant Peacock Bass fishing.</p>
+        </div>
+      </article>
+      <article class="data-panel reveal">
+        <span class="panel-label">Environments we explore</span>
+        <p>Lakes · Creek entrances · Beaches · Submerged timber and structures · Riverbanks · Water transition zones</p>
+        <p>The operation’s mobility allows the team to follow natural river conditions and reposition according to the best fishing opportunities.</p>
+      </article>
+      <article class="feature-card reveal-right">
+        <img src="/assets/peacock7.jpeg" alt="Giant Peacock Bass">
+        <div>
+          <span>Cichla temensis</span>
+          <h3>Why so special?</h3>
+          <p>One of the most sought-after freshwater sportfish in the world.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section species">
+      <div class="section-heading reveal">
+        <span class="eyebrow dark">Why is giant Peacock Bass so special?</span>
+        <h2>The power of the strike.</h2>
+        <p>Its strength, size, and aggressive strikes make every catch an intensely visual experience.</p>
+        <p>Fishing may involve topwater lures, subsurface techniques, and different strategies selected according to fish behavior.</p>
+        <p>During certain periods, the fish also display especially intense coloration, with strong yellow tones, reddish chests, and well-defined black bars.</p>
+        <p>It is not only the size of the fish that makes this experience special. It is the power of the strike, the speed of the fight, and the emotion of seeing the fish react on the surface.</p>
+      </div>
+    </section>
+
+    <section class="split-luxury section fishing-section" id="fishing">
+      <div class="camp-slider reveal-left">
+        <button class="slider-btn prev">&#10094;</button>
+        <div class="slides">
+          <img src="/assets/peacock1.jpeg" class="slide active" alt="">
+          <img src="/assets/peacock3.jpeg" class="slide" alt="">
+          <img src="/assets/peacock4.jpeg" class="slide" alt="">
+          <img src="/assets/peacockbassPeixe5.jpeg" class="slide" alt="">
+        </div>
+        <button class="slider-btn next">&#10095;</button>
+      </div>
+      <div class="split-copy reveal-right">
+        <span class="eyebrow dark">What is the fishing experience like?</span>
+        <h2>Active and technical.</h2>
+        <p>The fishing experience was designed for anglers who enjoy an active, technical, and strategic pursuit.</p>
+        <p>Each boat accommodates two anglers and one guide. During the day, the boats explore different areas according to the conditions they encounter.</p>
+        <p>The guides have extensive experience in the region and constantly work on reading the river, water levels, weather, structures, and fish behavior.</p>
+        <p>Anglers remain focused on fishing throughout the day, carrying lunch on board and returning to the main vessel at the end of the afternoon.</p>
+        <p>The combination of mobility, technical knowledge, and constant adaptation turns every day into a new opportunity.</p>
+      </div>
+    </section>
+
+    <section class="split-luxury section" id="vessel">
+      <div class="split-copy reveal-left">
+        <span class="eyebrow dark">What is the vessel like?</span>
+        <h2>Comfort on the river.</h2>
+        <p>The operation takes place aboard a luxury vessel designed to combine mobility, comfort, and a complete Rio Negro experience.</p>
+        <p>Guests have access to private cabins, private bathrooms, air conditioning, hot water, comfortable common areas, dining and social spaces, and food and beverage service.</p>
+        <p>The vessel allows guests to remain close to the fishing areas throughout the expedition without giving up comfort after a long day on the river.</p>
+        <p>The scenery also changes constantly. With each move, anglers may wake up or travel through a new region of the Amazon.</p>
+      </div>
+      <div class="camp-slider reveal-right">
+        <button class="slider-btn prev">&#10094;</button>
+        <div class="slides">
+          <img src="/assets/peacockbassTrip (1).jpeg" class="slide active" alt="">
+          <img src="/assets/peacockbassTrip (2).jpeg" class="slide" alt="">
+          <img src="/assets/peacockbassTrip (3).jpeg" class="slide" alt="">
+          <img src="/assets/peacockbassTrip (4).jpeg" class="slide" alt="">
+          <img src="/assets/peacockbassTrip (6).jpeg" class="slide" alt="">
+          <img src="/assets/peacockbassTrip (8).jpeg" class="slide" alt="">
+          <img src="/assets/banheiroViagem.jpg" class="slide" alt="">
+        </div>
+        <button class="slider-btn next">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="section journey" id="journey">
+      <div class="section-heading reveal">
+        <span class="eyebrow">How does the journey work?</span>
+        <h2>Overview.</h2>
+        <p>Every trip begins and ends in Manaus.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal-left"><span>Day 0</span><h3>Journey begins</h3><p>Departure from your hometown and arrival in Manaus according to your selected flight itinerary.</p></article>
+        <article class="timeline-item reveal-right"><span>Day 1</span><h3>Arrival and boarding</h3><p>Airport reception, transfer, welcome, trip orientation, boarding, and the beginning of navigation toward the first fishing area. Depending on the arrival time, afternoon fishing may be possible.</p></article>
+        <article class="timeline-item reveal-left"><span>Days 2 – 7</span><h3>Fishing expedition</h3><p>Six full days exploring different regions, structures, and productive areas of the Rio Negro and its tributaries, accompanied by experienced local guides.</p></article>
+        <article class="timeline-item reveal-right"><span>Day 8</span><h3>Return to Manaus</h3><p>A final fishing opportunity during the return navigation, followed by transfer to the airport or hotel according to each guest’s itinerary.</p></article>
+        <article class="timeline-item reveal-left"><span>Day 9</span><h3>Return home</h3><p>Departure from Manaus to your final destination.</p></article>
+      </div>
+    </section>
+
+    <section class="chapter section" id="itinerary">
+      <div class="chapter-number reveal-left"><img src="/assets/bannerCardPeacockTeste - Copia.jpg" alt="Itinerary"></div>
+      <div class="chapter-copy chapter-text reveal-right">
+        <span class="eyebrow dark">Detailed itinerary</span>
+        <h2>Want to see the full itinerary?</h2>
+        <p>The detailed itinerary is coming soon. Contact our team for details.</p>
+        <p><a href="#contact" class="btn btn-gold">Ask About the Itinerary</a></p>
+      </div>
+    </section>
+
+    <section class="section dates" id="dates">
+      <div class="section-heading reveal">
+        <span class="eyebrow dark">When can you join?</span>
+        <h2>Upcoming expedition windows.</h2>
+        <p>Availability upon request</p>
+      </div>
+      <div class="dates-grid reveal">
+        <div class="date-card">
+          <h3>2027</h3>
+          <p><span>Week 1</span> Sep 24 – Sep 30</p>
+          <p><span>Week 2</span> Oct 1 – Oct 7</p>
+          <p><span>Week 3</span> Oct 8 – Oct 14</p>
+          <p><span>Week 4</span> Oct 15 – Oct 21</p>
+          <p><span>Week 5</span> Oct 22 – Oct 28</p>
+          <p><span>Week 6</span> Oct 28 – Nov 4</p>
+        </div>
+        <div class="date-card">
+          <h3>Your week</h3>
+          <p><span>Start and finish</span> Manaus</p>
+          <p><span>Fishing</span> 6 full days</p>
+          <p><span>Group size</span> Up to 10 anglers</p>
+          <p><span>Price</span> US$6,499 per person</p>
+          <br>
+          <a href="#contact" class="btn btn-gold">Request Availability</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section included-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow dark">What’s included and what’s not?</span>
+        <h2>Expedition details.</h2>
+      </div>
+      <div class="included-grid reveal">
+        <div class="included-card">
+          <h3>Included</h3>
+          <ul>
+            <li>Airport transfers in Manaus</li>
+            <li>Two hotel nights in Manaus, with breakfast</li>
+            <li>Charter flights to the fishing region</li>
+            <li>Full accommodation on the vessel</li>
+            <li>All meals, beverages, and open bar</li>
+            <li>Conventional fishing gear and tackle</li>
+            <li>Fishing licenses, when required</li>
+            <li>Professional guides</li>
+            <li>Daily laundry service</li>
+            <li>Presence and hosting by Wellington</li>
+            <li>English-speaking host throughout the trip</li>
+          </ul>
+        </div>
+        <div class="included-card not-included">
+          <h3>Not included</h3>
+          <ul>
+            <li>International flights</li>
+            <li>Fly-fishing equipment</li>
+            <li>Tips</li>
+            <li>Personal expenses</li>
+            <li>Travel insurance</li>
+            <li>Additional hotel nights in Manaus</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="price-card reveal">
+        <span class="eyebrow dark">What is the price and how many anglers can join?</span>
+        <h2>Limited to 10 anglers.</h2>
+        <div class="price">$6,499 <span>USD per person</span></div>
+        <p>Each week is limited to a maximum of ten anglers, allowing for an organized, comfortable experience focused on fishing quality.</p>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="cta-inner reveal">
+        <span class="eyebrow">How do you reserve your spot?</span>
+        <h2>Plan your Peacock Bass expedition.</h2>
+        <p>Our team is available to help you choose the best dates, answer your questions, and guide you through the entire booking process.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/5585991848597?text=Hi!%20I%27d%20like%20to%20check%20availability%20for%20the%20Trophy%20Peacock%20Bass%20trip." target="_blank" class="btn btn-gold">Request Availability</a>
+          <a href="index.html#contact" class="btn btn-ghost">Speak With Our Team</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer">
     <div class="footer-grid">
 
-      <!-- COLUNA 1 -->
       <div class="footer-col">
         <h4>Speak with a fishing expert</h4>
         <p class="letras">Call Wellington Melo</p>
-        <!-- <strong>- President -</strong> -->
         <a href="tel:+12543628136">
           <p>📞 (254) 362-8136</p>
         </a>
         <a class="textContatoWppAbout"
           href="https://wa.me/5585991848597?text=Welcome! Leave your message and we will get back to you soon."
           target="_blank">Whatsapp: +55 (85) 99184-8597</a>
-
         <br>
-
-        <!-- <p class="letras">Call Arden Debelle</p>
-        <a href="tel:+12146821851">
-          <p>📞 (214) 682-1851</p>
-        </a> 
-        <a href="https://wa.me/12146821851" class="textContatoWppAbout" target="_blank">WhatsApp: +1 (214)
-          682-1851</a>-->
-<br>
-        <ul class="footer__links">
-          <li>
-            <button class="wtrvl-checkout_button" id="wetravel_button_widget" data-env="https://www.wetravel.com"
-              data-version="v0.3" data-uid="1275623" data-uuid="27424822"
-              href="https://www.wetravel.com/checkout_embed?uuid=27424822" style="background-color:#33ae3f;color:#ffffff;border: 0px;border-radius: 5px;font-family:
-            'Poppins', sans-serif;font-weight: 400;font-size: 14px;-webkit-font-smoothing:
-            antialiased;text-transform: capitalize;    width: 95px; height: 50px; text-decoration: none;text-align:
-            center;line-height: 14px;display: inline-block; cursor: pointer;">Book Now</button>
-          </li>
       </div>
 
-
-      <!-- COLUNA 2 -->
       <div class="footer-col center">
         <h4>Navigation</h4>
         <ul>
-          <a href="#">
+          <a href="index.html">
             <li>Home</li>
           </a>
-          <a href="#">
+          <a href="contact.html">
             <li>Contact</li>
           </a>
           <a href="multiSpecies.html">
             <li>Amazon Multi-Species Trip</li>
           </a>
           <a href="sportFishingPeacock.html">
-            <li>Giant Amazon Peacock Bass</li>
+            <li>Trophy Peacock Bass Luxury Jet Trip</li>
           </a>
-          <a href="exploratoryTrip.html">
-            <li>Amazon Exploratory Trip</li>
+          <a href="exploratoryNew">
+            <li>Unfished Waters — Exploratory Trip</li>
           </a>
         </ul>
 
@@ -337,24 +311,19 @@
         </div>
       </div>
 
-      <!-- COLUNA 3 -->
       <div class="footer-col right">
         <h4>Social Media</h4>
         <a
           href="https://www.instagram.com/amazonfishingw?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D">
           <p>- Instagram -</p>
         </a>
-
         <a href="https://www.facebook.com/Amazonfishingwild?locale=es_LA">
           <p>- Facebook -</p>
         </a>
-
         <a href="https://www.youtube.com/@AmazonFishingWild">
           <p>- Youtube -</p>
         </a>
-
         <br>
-
         <h4>Email us</h4>
         <p>master@amazonfishingwild.com</p>
       </div>
@@ -364,109 +333,37 @@
     <div class="footer-bottom">
       Copyright © 2024 Amazon Fishing Wild. All rights reserved.
     </div>
-    <div class="footerPolicys">
-            <a class="btnP" href="privacyPolicy.html">Privacy Policy</a>
-        </div>
 
+    <div class="footerPolicys">
+      <a class="btnP" href="privacyPolicy.html">Privacy Policy</a>
+    </div>
   </footer>
 
-  <script src="https://cdn.wetravel.com/widgets/embed_checkout.js"></script>
-  <script src="https://unpkg.com/scrollreveal"></script>
-  <script src="/js/mainExploratory.js?v=1.0.4"></script>
-  <script src="/js/multSpeciesModal.js?v=1.0.4"></script>
-
-
-  <script
-    id="mcjs">!function (c, h, i, m, p) { m = c.createElement(h), p = c.getElementsByTagName(h)[0], m.async = 1, m.src = i, p.parentNode.insertBefore(m, p) }(document, "script", "https://chimpstatic.com/mcjs-connected/js/users/f963dcc1aa47a109fc7419161/d5835ed4814c45f7c7f6d09bc.js");</script>
-
   <script>
-    /* ================================
-       GALERIA V2 - LÓGICA
-    ================================ */
+    const navMenu = document.getElementById('navMenu');
+    document.getElementById('navToggle').addEventListener('click', () => navMenu.classList.toggle('active'));
 
-    (function () {
-      const carousel = document.getElementById("galleryV2Carousel");
-      const leftBtn = document.querySelector(".galleryV2-btn.left");
-      const rightBtn = document.querySelector(".galleryV2-btn.right");
-      const dotsWrap = document.getElementById("galleryV2Dots");
-
-      if (!carousel) return;
-
-      const items = Array.from(carousel.children);
-
-      // criar dots
-      items.forEach((_, i) => {
-        const dot = document.createElement("button");
-        if (i === 0) dot.classList.add("active");
-        dot.dataset.index = i;
-        dotsWrap.appendChild(dot);
+    const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+    function revealOnScroll() {
+      reveals.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight - 100) el.classList.add('active');
       });
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
 
-      const dots = Array.from(dotsWrap.children);
-
-      // scroll por card
-      const cardWidth = items[0].offsetWidth + 22;
-
-      leftBtn.onclick = () => {
-        carousel.scrollBy({ left: -cardWidth, behavior: "smooth" });
-      };
-
-      rightBtn.onclick = () => {
-        carousel.scrollBy({ left: cardWidth, behavior: "smooth" });
-      };
-
-      // atualizar dots
-      function updateDots() {
-        const center = carousel.scrollLeft + carousel.clientWidth / 2;
-
-        let activeIndex = 0;
-        items.forEach((item, i) => {
-          const mid = item.offsetLeft + item.clientWidth / 2;
-          if (Math.abs(mid - center) < Math.abs(items[activeIndex].offsetLeft + items[activeIndex].clientWidth / 2 - center)) {
-            activeIndex = i;
-          }
-        });
-
-        dots.forEach(d => d.classList.remove("active"));
-        dots[activeIndex].classList.add("active");
+    document.querySelectorAll('.camp-slider').forEach(slider => {
+      const slides = slider.querySelectorAll('.slide');
+      let current = 0;
+      function move(step) {
+        slides[current].classList.remove('active');
+        current = (current + step + slides.length) % slides.length;
+        slides[current].classList.add('active');
       }
-
-      carousel.addEventListener("scroll", () => {
-        clearTimeout(carousel._scrollTimer);
-        carousel._scrollTimer = setTimeout(updateDots, 80);
-      });
-
-      // dots -> mover carousel
-      dots.forEach(dot => {
-        dot.addEventListener("click", () => {
-          const index = Number(dot.dataset.index);
-          carousel.scrollTo({
-            left: items[index].offsetLeft - 20,
-            behavior: "smooth"
-          });
-        });
-      });
-    })();
-
-    function openVideoModal() {
-      const modal = document.getElementById("videoModal");
-      const iframe = document.getElementById("youtubeFrame");
-
-      iframe.src =
-        "https://www.youtube-nocookie.com/embed/AHZfecemQhM?autoplay=1&rel=0";
-      modal.style.display = "flex";
-    }
-
-    function closeVideoModal() {
-      const modal = document.getElementById("videoModal");
-      const iframe = document.getElementById("youtubeFrame");
-
-      iframe.src = "";
-      modal.style.display = "none";
-    }
-
+      slider.querySelector('.next').addEventListener('click', () => move(1));
+      slider.querySelector('.prev').addEventListener('click', () => move(-1));
+      setInterval(() => move(1), 5000);
+    });
   </script>
-
 </body>
-
 </html>

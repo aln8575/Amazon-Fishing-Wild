@@ -846,7 +846,7 @@ height: 186px;
 }
 
 .cta h2 {
-  font-size: clamp(58px, 10vw, 130px);
+  font-size: 65px;
   color: var(--cream);
   letter-spacing: -.05em;
 }
