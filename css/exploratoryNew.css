@@ -240,11 +240,11 @@ p {
     align-items: center;
     gap: 10px;
     margin-bottom: 22px;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 900;
     letter-spacing: 0.28em;
     text-transform: uppercase;
-    color: var(--gold-2);
+    color: var(--gold-2); 
     text-shadow: 0 2px 2px rgb(0 0 0);
 }
 
@@ -263,7 +263,7 @@ p {
 } */
 
 .hero h1 {
-  font-size: 63px;
+  font-size: 60px;
   letter-spacing: -.06em;
   color: var(--cream);
   text-shadow: 0 30px 80px rgba(0, 0, 0, .75);
